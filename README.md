@@ -1,3 +1,5 @@
+
+
 # TokenSearchField
 > A searchfield with tokens for macOS
 
@@ -8,5 +10,7 @@ Finder and Mail make use of something that looks a bit like _NSTokenField_, but 
 ![TokenSearchField is licensed under the MIT license][mit-badge]
 
 ## License
+
+Copyright (c) 2016 Crosscoded (Kit Cross)
 
 [mit-badge]: https://img.shields.io/badge/license-MIT-blue.svg
